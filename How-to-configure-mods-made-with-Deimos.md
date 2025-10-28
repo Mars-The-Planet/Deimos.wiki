@@ -5,4 +5,12 @@ There are two main ways to configure mods made with Deimos.
  If you are using **Fabric**, you will first need to [Install Mod Menu](https://modrinth.com/mod/modmenu/versions). Afterwards, on the title screen or in the game menu, click on the button that says Mods -> the mod you want to edit -> the button with the three sliders (in the upper right corner)
 
 ## From the config file
+First, you will need to locate the config folder. 
+ ### 1.) If you are trying to configure a client-side mod or a mod in single-player. 
+You can just open the Resource Pack folder and then navigate into its parent directory. For example, if I have my resource packs in `C:\minecraft\Instances\Example\resourcepacks`, then `C:\minecraft\Instances\Example` is the instance folder. From there, navigate into the config folder, which in our example will be in `C:\minecraft\Instances\Example\config`. 
+
+
+
+
+
 First, you need to locate the folder of your Minecraft instance. The easiest and most universal way to do it is by opening the Resource pack folder and then navigating into its parent directory. For example, if I have my resource packs in C:\minecraft\Instances\Example\resourcepacks, then C:\minecraft\Instances\Example is the instance folder. From there, navigate into the config folder, which in our example will be in C:\minecraft\Instances\Example\config. In there, select any of the config files and edit them. All of my mods use the JSON format.
