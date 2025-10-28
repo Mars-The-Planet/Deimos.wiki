@@ -6,8 +6,11 @@ There are two main ways to configure mods made with Deimos.
 
 ## From the config file
 First, you will need to locate the config folder. 
- ### 1.) If you are trying to configure a client-side mod or a mod in single-player. 
+ ### 1.) If you are trying to configure a client-side mod or a mod in singleplayer
 You can just open the Resource Pack folder and then navigate into its parent directory. For example, if I have my resource packs in `C:\minecraft\Instances\Example\resourcepacks`, then `C:\minecraft\Instances\Example` is the instance folder. From there, navigate into the config folder, which in our example will be in `C:\minecraft\Instances\Example\config`. 
+
+ ### 2.) If you are trying to configure a mod on a dedicated server
+Just go into the server folder, and there you should see a folder called config.
 
 
 
