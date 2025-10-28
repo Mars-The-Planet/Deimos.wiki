@@ -12,8 +12,4 @@ You can just open the Resource Pack folder and then navigate into its parent dir
  ### 2.) If you are trying to configure a mod on a dedicated server
 Just go into the server folder, and there you should see a folder called config.
 
-
-
-
-
-First, you need to locate the folder of your Minecraft instance. The easiest and most universal way to do it is by opening the Resource pack folder and then navigating into its parent directory. For example, if I have my resource packs in C:\minecraft\Instances\Example\resourcepacks, then C:\minecraft\Instances\Example is the instance folder. From there, navigate into the config folder, which in our example will be in C:\minecraft\Instances\Example\config. In there, select any of the config files and edit them. All of my mods use the JSON format.
+ ### Editing the config
