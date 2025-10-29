@@ -4,6 +4,7 @@ There are two main ways to configure mods made with Deimos.
 ![Neoforge Config Guide](https://i.imgur.com/1k1LGgZ.png)
 
  If you are using **Fabric**, you will first need to [Install Mod Menu](https://modrinth.com/mod/modmenu/versions). Afterwards, on the title screen or in the game menu, click on the button that says Mods -> the mod you want to edit -> the button with the three sliders (in the upper right corner)
+![Fabric config guide](https://i.imgur.com/bIDa2E5.png)
 
 ## From the config file
 First, you will need to locate the config folder. 
