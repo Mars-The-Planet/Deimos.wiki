@@ -15,7 +15,8 @@ Just go into the server folder, and there you should see a folder called config.
 
  ### Editing the config
 All mods made with Deimos use JSON files to store configs. You can edit these files with any basic text editor. For example, Windows has Notepad preinstalled. Some server hosts make it possible to edit these files directly on their website. 
-```{
+```
+{
   "max_length": 15,
   "blocks_cut_through_by_lasers": [
     "minecraft:air",
@@ -28,3 +29,4 @@ All mods made with Deimos use JSON files to store configs. You can edit these fi
     "minecraft:dead_bush"
   ]
 }
+```
