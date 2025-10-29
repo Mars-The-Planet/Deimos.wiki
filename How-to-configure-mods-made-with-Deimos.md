@@ -14,7 +14,7 @@ You can just open the Resource Pack folder and then navigate into its parent dir
 Just go into the server folder, and there you should see a folder called config.
 
  ### Editing the config
-All mods made with Deimos use JSON files to store configs. You can edit these files with any basic text editor. For example, Windows has Notepad preinstalled. Some server hosts allow you to edit these files directly on their website. Individual config options are stored in pairs of key:value. Do not edit keys, only edit values. When values are in a you will need to place a comma after every entry apart from the last one.
+All mods made with Deimos use JSON files to store configs. You can edit these files with any basic text editor. For example, Windows has Notepad preinstalled. Some server hosts allow you to edit these files directly on their website. Individual config options are stored in pairs of key:value. Do not edit keys, only edit values. When values are represented by a list, you will need to place a comma after every entry apart from the last one.
 ```
 {
   "max_length": 15,
