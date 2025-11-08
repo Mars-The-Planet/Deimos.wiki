@@ -1,0 +1,1 @@
+[![Download on CurseForge](https://i.imgur.com/pdvYSJD.png)](https://www.curseforge.com/minecraft/mc-mods/deimos-fabric-forge-neoforge) [![Download on Modrnith](https://i.imgur.com/YnDEF9e.png)](https://modrinth.com/mod/deimos) [![Support me on Patreon](https://i.imgur.com/fAbN00y.png)](https://www.patreon.com/MarsThePlanet)
