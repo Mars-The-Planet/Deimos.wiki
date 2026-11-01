@@ -31,3 +31,6 @@ All mods made with Deimos use JSON files to store configs. You can edit these fi
   ]
 }
 ```
+
+ ### Configuring on Athernos
+You can configure mods using Deimos most likely with every server host. But since I get asked this very often, here is a guide on how to configure them specifically on Athernos. First you click on your server -> go to Files -> go to the `config` folder -> find a json file with the mod id of the mod you are trying to configure and open it -> change the values you want to edit -> click save and you are done. It will probably work very similarly on other server hosts.
